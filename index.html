@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Expense & Budget Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1>Student Budget & Expense Planner</h1>
+      <p>Monthly Allowance Overview &bull; December 2026</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Income & Balance Summary Cards -->
+    <section class="summary-grid" aria-label="Income Overview">
+      <article class="card">
+        <h2>Monthly Allowance</h2>
+        <p class="amount income">&#8377;12,000</p>
+      </article>
+      <article class="card">
+        <h2>Total Expenses</h2>
+        <p class="amount expense">&#8377;7,850</p>
+      </article>
+      <article class="card">
+        <h2>Remaining Balance</h2>
+        <p class="amount balance">&#8377;4,150</p>
+      </article>
+    </section>
+
+    <!-- Category-wise Expense Table -->
+    <section class="panel" aria-label="Expense Breakdown">
+      <h2>Category-Wise Daily Expenses</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Category</th>
+              <th>Description</th>
+              <th>Amount</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>10 Dec</td>
+              <td><span class="badge food">Food</span></td>
+              <td>Mess &amp; Canteen Meals</td>
+              <td>&#8377;3,200</td>
+            </tr>
+            <tr>
+              <td>11 Dec</td>
+              <td><span class="badge travel">Travel</span></td>
+              <td>Bus Pass &amp; Auto Fare</td>
+              <td>&#8377;1,150</td>
+            </tr>
+            <tr>
+              <td>12 Dec</td>
+              <td><span class="badge study">Academics</span></td>
+              <td>Printouts &amp; Lab Record Book</td>
+              <td>&#8377;900</td>
+            </tr>
+            <tr>
+              <td>13 Dec</td>
+              <td><span class="badge bills">Utilities</span></td>
+              <td>Mobile Recharge &amp; Wi-Fi</td>
+              <td>&#8377;2,600</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Savings Goals -->
+    <section class="panel" aria-label="Savings Goals">
+      <h2>Savings Goals</h2>
+      <div class="goal">
+        <div class="goal-header">
+          <span>Emergency Fund (&#8377;3,000 / &#8377;5,000)</span>
+          <span>60%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 60%;"></div>
+        </div>
+      </div>
+
+      <div class="goal">
+        <div class="goal-header">
+          <span>Tech &amp; Course Fund (&#8377;1,150 / &#8377;2,500)</span>
+          <span>46%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill secondary" style="width: 46%;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built with Semantic HTML5 &amp; Modern CSS &bull; No External Dependencies</p>
+  </footer>
+</body>
+</html>
